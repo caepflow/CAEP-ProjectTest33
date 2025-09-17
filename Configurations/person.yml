@@ -1,0 +1,11 @@
+id: 9f8dcaac-6fd3-4400-99d1-8bd134df0ea9
+type: person
+description: Person that use the system
+name: Person
+interactions:
+- type: software-system
+  targetId: 6f3b6a2c-1ce4-43d6-b447-ee15a981fed9
+  level: context
+- type: web-application
+  targetId: dbd93ba1-caae-491a-a82d-3053e2e03fcb
+  level: container

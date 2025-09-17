@@ -1,0 +1,31 @@
+id: 01333f08-219b-4181-a242-0c0d3f0d5e37
+name: Microservice
+type: service
+description: Microservice
+namespace: Ca.CaepFlow.Service
+target:
+  framework: net
+  version: 9
+disableRequiredKeyword: true
+data:
+  orm: EntityFrameworkCore
+children:
+- id: b3600e35-b49e-4324-a66c-ad35476486e6
+  type: operation
+- id: 38c4fdf0-4139-4a33-857e-204c2f871fcb
+  type: dto
+- id: 1fec443c-b8b4-4276-aa54-65b96a962c30
+  type: entity
+interactions:
+- type: database
+  targetId: 439d6f3a-7557-4a71-bfc4-bd888b342673
+  level: container
+- type: gateway
+  targetId: 23f50d42-9322-4f8c-9837-041f5198c168
+  level: container
+mappings:
+- entity: DataEntity
+  contract: DataTransferObject
+- entity: DataEntity
+  contract: DataTransferObject
+  inverse: true
